@@ -191,6 +191,7 @@ function batchData() {
   let otherBatch = false
   let amnt = Math.min(lastUniverseIds.length, batchSize);
   if (amnt == 0) { return }
+  
   for (let i = 0; i < amnt; i++) {
     uniIds.push(lastUniverseIds.shift())
   }
